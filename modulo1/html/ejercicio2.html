@@ -1,0 +1,72 @@
+<!--USO DE LINK O HIPERVINCULOS-->
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>
+        ENLACES O HIPERVINCULOS
+    </title>
+</head>
+<body>
+    <a href="Ejercicio1.html"> Ejercicio 1 </a>
+    <br>
+    <a href="Carpeta1/Enlace2.html">Enlace 2</a>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dominó Sencillo</title>
+    <link rel="stylesheet" href="../CSS/estilo_domino.css">
+</head>
+<body>
+
+    <div class="ficha">
+        <div class="mitad">6</div>
+        <div class="mitad">4</div>
+    </div>
+
+    <div class="ficha destacada">
+        <div class="mitad">4</div>
+        <div class="mitad">2</div>
+    </div>
+
+    <div class="ficha">
+        <div class="mitad">2</div>
+        <div class="mitad">5</div>
+    </div>
+
+</body>
+</html>
+
+
+
+.ficha {
+    display: inline-block;
+    width: 60px;
+    padding: 10px;
+    border: 2px solid steelblue;
+    margin-right: 12px;
+    background-color: aliceblue;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.mitad {
+    padding: 12px 0;
+}
+
+/* Línea que divide la ficha a la mitad */
+.mitad:first-child {
+    border-bottom: 2px solid steelblue;
+}
+
+/* Misma clase .destacada de tu captura */
+.destacada {
+    position: relative;
+    top: 15px;
+    left: 10px;
+}

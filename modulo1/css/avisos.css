@@ -1,0 +1,16 @@
+body {
+    background-color: #c9f6f4;
+    font-family: Arial, sans-serif;
+}
+
+/* Estilos de los titulos principales */
+h1 {
+    color: rgb(80, 80, 133);
+    font-size: 32px;
+}
+
+/*Estilos de los párrafos */
+p {
+    color: rgb(19, 19, 19);
+    font-size: 18px;
+}

@@ -1,0 +1,554 @@
+.hijo {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 100px;/*dezplaza un elemento hacia abajo*/
+    left: 10px;/*lo mueve a la izquierda*/
+    background-color:white;
+}
+.a {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 100px;/*dezplaza un elemento hacia abajo*/
+    left: 115px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.b {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 100px;/*dezplaza un elemento hacia abajo*/
+    left: 220px;/*lo mueve a la izquierda*/
+}
+.c {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 100px;/*dezplaza un elemento hacia abajo*/
+    left: 325px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.d {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 100px;/*dezplaza un elemento hacia abajo*/
+    left: 425px;/*lo mueve a la izquierda*/
+}
+.e {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 100px;/*dezplaza un elemento hacia abajo*/
+    left: 525px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.f {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 100px;/*dezplaza un elemento hacia abajo*/
+    left: 625px;/*lo mueve a la izquierda*/
+}
+.g {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 100px;/*dezplaza un elemento hacia abajo*/
+    left: 725px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.h {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 200px;/*dezplaza un elemento hacia abajo*/
+    left: 10px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.i {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 200px;/*dezplaza un elemento hacia abajo*/
+    left: 115px;/*lo mueve a la izquierda*/
+}
+.j {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 200px;/*dezplaza un elemento hacia abajo*/
+    left: 220px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.k {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 200px;/*dezplaza un elemento hacia abajo*/
+    left: 325px;/*lo mueve a la izquierda*/
+}
+.l {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 200px;/*dezplaza un elemento hacia abajo*/
+    left: 425px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.m {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 200px;/*dezplaza un elemento hacia abajo*/
+    left: 525px;/*lo mueve a la izquierda*/
+}
+.n {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 200px;/*dezplaza un elemento hacia abajo*/
+    left: 625px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.ñ {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 200px;/*dezplaza un elemento hacia abajo*/
+    left: 725px;/*lo mueve a la izquierda*/
+}
+.o {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 300px;/*dezplaza un elemento hacia abajo*/
+    left: 10px;/*lo mueve a la izquierda*/
+    background-color:white;
+}
+.p {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 300px;/*dezplaza un elemento hacia abajo*/
+    left: 115px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.q {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 300px;/*dezplaza un elemento hacia abajo*/
+    left: 220px;/*lo mueve a la izquierda*/
+}
+.r {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 300px;/*dezplaza un elemento hacia abajo*/
+    left: 325px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.s {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 300px;/*dezplaza un elemento hacia abajo*/
+    left: 425px;/*lo mueve a la izquierda*/
+}
+.t {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 300px;/*dezplaza un elemento hacia abajo*/
+    left: 525px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.u {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 300px;/*dezplaza un elemento hacia abajo*/
+    left: 625px;/*lo mueve a la izquierda*/
+}
+.v {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 300px;/*dezplaza un elemento hacia abajo*/
+    left: 725px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.w {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 400px;/*dezplaza un elemento hacia abajo*/
+    left: 10px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.x {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 400px;/*dezplaza un elemento hacia abajo*/
+    left: 115px;/*lo mueve a la izquierda*/
+}
+.y {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 400px;/*dezplaza un elemento hacia abajo*/
+    left: 220px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.z {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 400px;/*dezplaza un elemento hacia abajo*/
+    left: 325px;/*lo mueve a la izquierda*/
+}
+.sa {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 400px;/*dezplaza un elemento hacia abajo*/
+    left: 425px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.sb {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 400px;/*dezplaza un elemento hacia abajo*/
+    left: 525px;/*lo mueve a la izquierda*/
+}
+.sc {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 400px;/*dezplaza un elemento hacia abajo*/
+    left: 625px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.sd {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 400px;/*dezplaza un elemento hacia abajo*/
+    left: 725px;/*lo mueve a la izquierda*/
+}
+.se {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 500px;/*dezplaza un elemento hacia abajo*/
+    left: 10px;/*lo mueve a la izquierda*/
+    background-color:white;
+}
+.sf {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 500px;/*dezplaza un elemento hacia abajo*/
+    left: 115px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.sg {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 500px;/*dezplaza un elemento hacia abajo*/
+    left: 220px;/*lo mueve a la izquierda*/
+}
+.sh {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 500px;/*dezplaza un elemento hacia abajo*/
+    left: 325px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.si {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 500px;/*dezplaza un elemento hacia abajo*/
+    left: 425px;/*lo mueve a la izquierda*/
+}
+.sj {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 500px;/*dezplaza un elemento hacia abajo*/
+    left: 525px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.sk {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 500px;/*dezplaza un elemento hacia abajo*/
+    left: 625px;/*lo mueve a la izquierda*/
+}
+.sl {
+    position: absolute;
+    border: 3px solid ;
+    width: 100px;
+    height: 100px;
+    top: 500px;/*dezplaza un elemento hacia abajo*/
+    left: 725px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.sm {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 600px;/*dezplaza un elemento hacia abajo*/
+    left: 10px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.sn {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 600px;/*dezplaza un elemento hacia abajo*/
+    left: 115px;/*lo mueve a la izquierda*/
+}
+.sñ {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 600px;/*dezplaza un elemento hacia abajo*/
+    left: 220px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.so {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 600px;/*dezplaza un elemento hacia abajo*/
+    left: 325px;/*lo mueve a la izquierda*/
+}
+.sp {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 600px;/*dezplaza un elemento hacia abajo*/
+    left: 425px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.sq {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 600px;/*dezplaza un elemento hacia abajo*/
+    left: 525px;/*lo mueve a la izquierda*/
+}
+.sr {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 600px;/*dezplaza un elemento hacia abajo*/
+    left: 625px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.ss {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 600px;/*dezplaza un elemento hacia abajo*/
+    left: 725px;/*lo mueve a la izquierda*/
+}
+.st {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 700px;/*dezplaza un elemento hacia abajo*/
+    left: 10px;/*lo mueve a la izquierda*/
+}
+.su {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 700px;/*dezplaza un elemento hacia abajo*/
+    left: 115px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.sv {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 700px;/*dezplaza un elemento hacia abajo*/
+    left: 220px;/*lo mueve a la izquierda*/
+}
+.sw {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 700px;/*dezplaza un elemento hacia abajo*/
+    left: 325px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.sx {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 700px;/*dezplaza un elemento hacia abajo*/
+    left: 425px;/*lo mueve a la izquierda*/
+}
+.sy {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 700px;/*dezplaza un elemento hacia abajo*/
+    left: 525px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.sz {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 700px;/*dezplaza un elemento hacia abajo*/
+    left: 625px;/*lo mueve a la izquierda*/
+}
+.qa {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 700px;/*dezplaza un elemento hacia abajo*/
+    left: 725px;/*lo mueve a la izquierda*/
+    background-color: black;
+}
+.qb {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 800px;/*dezplaza un elemento hacia abajo*/
+    left: 10px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.qc {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 800px;/*dezplaza un elemento hacia abajo*/
+    left: 115px;/*lo mueve a la izquierda*/
+}
+.qd {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 800px;/*dezplaza un elemento hacia abajo*/
+    left: 220px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.qe {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 800px;/*dezplaza un elemento hacia abajo*/
+    left: 325px;/*lo mueve a la izquierda*/
+}
+.qf {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 800px;/*dezplaza un elemento hacia abajo*/
+    left: 425px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.qg {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 800px;/*dezplaza un elemento hacia abajo*/
+    left: 525px;/*lo mueve a la izquierda*/
+}
+.qh {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 800px;/*dezplaza un elemento hacia abajo*/
+    left: 625px;/*lo mueve a la izquierda*/
+    background-color: black
+}
+.qi {
+    position: absolute;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    top: 800px;/*dezplaza un elemento hacia abajo*/
+    left: 725px;/*lo mueve a la izquierda*/
+}
+.li {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    top: 800px;/*dezplaza un elemento hacia abajo*/
+    left: 925px;
+}

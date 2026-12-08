@@ -1,0 +1,7 @@
+.enlace {
+    color: navy;
+    font-weight: bold;
+}
+.enlace:hover {
+    color: darkgreen;
+}
